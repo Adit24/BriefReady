@@ -8,6 +8,12 @@ It analyzes client requirements, identifies missing information, prioritizes cla
 
 ---
 
+## 🚀 Live Demo
+
+- **Frontend:** https://brief-ready-steel.vercel.app/
+- **Backend API:** https://briefready-backend-zvsa.onrender.com/
+- **API Health Check:** https://briefready-backend-zvsa.onrender.com/health
+
 ## The Problem
 
 Freelancers and small teams often receive project requests through messages, emails, or informal conversations. These requests may lack important details such as scope, budget, timelines, and deliverables.
